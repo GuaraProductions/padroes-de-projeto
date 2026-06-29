@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d2t8nhdx37qjh"]
+
+[ext_resource type="PackedScene" path="res://object-pooling/without-pooling/scenes/naive_player.tscn" id="1"]
+
+[node name="WithoutPooling" type="Node2D" unique_id=1481472547]
+
+[node name="NaivePlayer" parent="." unique_id=1520295465 instance=ExtResource("1")]
+unique_name_in_owner = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=765421413]
+zoom = Vector2(0.2, 0.2)

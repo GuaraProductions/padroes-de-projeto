@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PoolConfig" format=3 uid="uid://brxjkao6s8gdh"]
+
+[ext_resource type="Script" uid="uid://cucprl31h18h4" path="res://object-pooling/scripts/pool_config.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b05wqjf4e8hao" path="res://object-pooling/scenes/bullet.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+pooled_scene = ExtResource("2")
+deactivate_signal = &"lifetime_timeout"

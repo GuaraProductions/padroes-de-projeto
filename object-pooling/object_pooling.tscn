@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://mmriwrgxx4cs"]
+
+[ext_resource type="PackedScene" path="res://object-pooling/scenes/player.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://object-pooling/scenes/pool_handler.tscn" id="2"]
+
+[node name="ObjectPooling" type="Node2D" unique_id=2043713020]
+
+[node name="PoolHandler" parent="." unique_id=447299457 instance=ExtResource("2")]
+unique_name_in_owner = true
+
+[node name="Player" parent="." unique_id=394795508 node_paths=PackedStringArray("pool_handler") instance=ExtResource("1")]
+unique_name_in_owner = true
+pool_handler = NodePath("../PoolHandler")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=145340816]
+zoom = Vector2(0.2, 0.2)
